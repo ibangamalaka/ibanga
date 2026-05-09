@@ -1,0 +1,611 @@
+[
+    {
+        "name": "BET Classics",
+        "logo": "https://i.imgur.com/pyqZgU7.png",
+        "url": "https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8",
+        "cat": "Divertissement",
+        "score": 2
+    },
+    {
+        "name": "FIFA+ French (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+        "url": "https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8",
+        "cat": "Sport",
+        "score": 2
+    },
+    {
+        "name": "Euronews Africanews Français",
+        "logo": "",
+        "url": "https://fd455e302ce44beb82997b99d4d215fc.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-fr_AfricaNews/playlist.m3u8",
+        "cat": "Infos",
+        "score": 1
+    },
+    {
+        "name": "Euronews French (720p)",
+        "logo": "https://i.imgur.com/8t9mdg9.png",
+        "url": "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8",
+        "cat": "Infos",
+        "score": 1
+    },
+    {
+        "name": "Euronews French HD (720p) [Geo-Blocked]",
+        "logo": "https://i.imgur.com/8t9mdg9.png",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/euronews/browser-HLS8/euronews.m3u8",
+        "cat": "Infos",
+        "score": 1
+    },
+    {
+        "name": "France 24 Arabic (1080p)",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+        "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
+        "cat": "Infos",
+        "score": 1
+    },
+    {
+        "name": "France 24 English (1080p)",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+        "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+        "cat": "Infos",
+        "score": 1
+    },
+    {
+        "name": "France 24 Español (1080p)",
+        "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+        "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
+        "cat": "Infos",
+        "score": 1
+    },
+    {
+        "name": "France 24 FAST English (1080p)",
+        "logo": "",
+        "url": "https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8",
+        "cat": "Infos",
+        "score": 1
+    },
+    {
+        "name": "France 24 French (1080p)",
+        "logo": "https://i.imgur.com/u8N6uoj.png",
+        "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
+        "cat": "Infos",
+        "score": 1
+    },
+    {
+        "name": "3ABN French",
+        "logo": "https://i.imgur.com/B5gsM7m.png",
+        "url": "https://3abn.bozztv.com/3abn2/Fre_live/smil:Fre_live.smil/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Afra Film",
+        "logo": "",
+        "url": "https://afrafhls.wns.live/hls/stream.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Afra Series",
+        "logo": "",
+        "url": "https://afrashls.wns.live/hls/stream.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Africanews French (720p)",
+        "logo": "https://i.imgur.com/5UxU4zc.png",
+        "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "An Giang TV2 (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/efrauLr.png",
+        "url": "https://tv.angiangtv.vn/live/kgtv2/kgtv2.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "BBC Top Gear France (1080p)",
+        "logo": "",
+        "url": "https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "BVB-Frauen",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-66337ea1307fa300082c28a0.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Canal 9 en Français (1080p)",
+        "logo": "https://i.imgur.com/TNciMh2.png",
+        "url": "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "CBC Sofra (576p)",
+        "logo": "https://i.imgur.com/YAdk2WR.png",
+        "url": "https://flu.systemnet.tv/CBCSofra/index.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "CGTN Français (1080p)",
+        "logo": "https://i.imgur.com/BwhledK.png",
+        "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Charlotte aux Fraises",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-60dc6937b450ad0007377e48.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Cheers + Frasier",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-66ba495ffe11e5000881f049.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Clubbing TV France",
+        "logo": "https://i.imgur.com/MyiA92q.png",
+        "url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Die Sieben-Millionen-Dollar-Frau",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-677fb078a4af36ad50111032.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Familien fra Bryggen",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "FilmRise Binge Watch France (720p)",
+        "logo": "",
+        "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "FilmRise Séries France (720p)",
+        "logo": "",
+        "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883033",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "FilmRise Z Nation France (720p)",
+        "logo": "",
+        "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883103",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "FOX 2 San Francisco CA (KTVU) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Fox_Networks_Group_US_logo.svg/960px-Fox_Networks_Group_US_logo.svg.png",
+        "url": "https://aegis-cloudfront-1.tubi.video/8d9284ec-c451-4e51-a1d4-d16e5c8972af/index.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "France 2 HD (720p) [Geo-Blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/France_2_2018.svg/960px-France_2_2018.svg.png",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-dash/france2hd.mpd",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "France 3 HD (720p) [Geo-Blocked]",
+        "logo": "",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-dash/france3hd.mpd",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "France 4 HD (720p) [Geo-Blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/france4hd/browser-dash/france4hd.mpd",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "France 5 HD (720p) [Geo-Blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/france5hd/browser-dash/france5hd.mpd",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "France Inter (288p)",
+        "logo": "https://i.imgur.com/MgBeU52.png",
+        "url": "https://raw.githubusercontent.com/Sibprod/streams/main/ressources/dm/py/hls/franceinter.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Franceinfo (720p) [Geo-Blocked]",
+        "logo": "https://i.imgur.com/eITXz6A.png",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/franceinfo/browser-HLS8/franceinfo.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Franchs TV (720p)",
+        "logo": "https://i.imgur.com/Rr9pKQh.png",
+        "url": "https://stream.oursnetworktv.com/latin/franchstv/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Francophonie24 (1080p)",
+        "logo": "https://i.imgur.com/uM1v1sd.png",
+        "url": "https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Franken Fernsehen (Nürnberg) (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/3pGGLLD.png",
+        "url": "https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "FrankenPlus (1080p)",
+        "logo": "",
+        "url": "https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Frasier",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Frasier",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-62cebf042ffc6d0007c4e59a.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Frasier",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-6400c095498393000878a634.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Frasier VIDAA TEST",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-67d4572a8d8dc3d775aa4428.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Frasier: Det bedste med Niles",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-6825f91b5c64675195a57f29.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Frasiers bedste gæstestjerner",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-6708f022565d3a0008a552f3.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Frasiers herlige højtider",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-6708f068a07d1a000800b403.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "FRATA TV (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/VxeTREd.png",
+        "url": "https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "HANDICAP TV France",
+        "logo": "https://i.imgur.com/vXbAeD0.png",
+        "url": "https://srv.webtvmanager.fr:3697/stream/play.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "I24 News French (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png",
+        "url": "https://bcovlive-a.akamaihd.net/41814196d97e433fb401c5e632d985e9/eu-central-1/5377161796001/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "ITV Un Village Français (1080p)",
+        "logo": "",
+        "url": "https://amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "La maison France 5",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-685a999bd33909bdd7d2fb1e.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Langt fra Bryggen",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-654a3fe6986ad20008a42add.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Le Figaro IDF (1080p)",
+        "logo": "https://i.imgur.com/a8RuRUQ.png",
+        "url": "https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "LMTV French (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/FVnq2cQ.png",
+        "url": "https://video1.getstreamhosting.com:1936/8282/8282/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Motorracing France",
+        "logo": "",
+        "url": "https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/7b971242-c5fe-11ec-967f-401ac48a6867/0/master.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Motorvision.tv (French)",
+        "logo": "https://i.imgur.com/5cs5GkJ.png",
+        "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883047",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Museum TV [Geo-blocked]",
+        "logo": "https://i.imgur.com/WbjURLo.png",
+        "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "MyTime Movie Network France (1080p)",
+        "logo": "",
+        "url": "https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Nature Time France (1080p)",
+        "logo": "https://i.imgur.com/72JmyjM.png",
+        "url": "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Nordisk krim fra Viaplay",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Pluto TV French Collection",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Pluto TV Investigation",
+        "logo": "https://i.imgur.com/8LdACfR.png",
+        "url": "https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Press TV French (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png",
+        "url": "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Rakuten TV Films Français (720p)",
+        "logo": "",
+        "url": "https://499fde1f527c4ce9af8917b3ee7a217a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-fr_Local/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Rakuten TV Top Films France (720p)",
+        "logo": "",
+        "url": "https://93ed06eba1ef4cf783b66dc6ea7c4f28.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5986/master.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "RT France (1080p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png",
+        "url": "https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "SF Commons Channel 29 (San Francisco CA) (480p)",
+        "logo": "https://i.imgur.com/aVkJkgm.png",
+        "url": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "SF Commons Channel 76 (San Francisco CA) (480p)",
+        "logo": "https://i.imgur.com/7L53Gju.png",
+        "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "SFGovTV2 San Francisco The City Channel (720p)",
+        "logo": "https://i.imgur.com/SOk5m5B.png",
+        "url": "https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_050/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "SFGovTV San Francisco The Government Channel (720p)",
+        "logo": "https://i.imgur.com/uYXuwmV.png",
+        "url": "https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Sophia TV Français (720p)",
+        "logo": "https://i.imgur.com/T2JPCq2.png",
+        "url": "https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "South Park",
+        "logo": "https://i.imgur.com/qA3KsTh.png",
+        "url": "https://jmp2.uk/plu-64edf6eaa7ec0d000812f58c.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "South Park En Français",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Starke Frauen (1080p)",
+        "logo": "",
+        "url": "https://mainstreamstarkefrauen-rakuten.amagi.tv/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "The L Word – Wenn Frauen lieben",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-68d2759a59fd82da3226492d.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "TLN Media San Francisco (720p)",
+        "logo": "https://www.lyngsat.com/logo/tv/tt/tln-media-us.png",
+        "url": "https://fuel-streaming-prod01.fuelmedia.io/v1/sem/b29d27bb-88af-42d1-937a-5bdf76b71c17.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Travelxp France (720p)",
+        "logo": "",
+        "url": "https://travelxp-travelxp-4-fr.rakuten.wurl.tv/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "TV5Monde France Belgique Suisse Monaco (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/WmRbudc.png",
+        "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/variant.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "TV5Monde France Belgium Switzerland Monaco HD (720p) [Geo-Blocked]",
+        "logo": "https://i.imgur.com/WmRbudc.png",
+        "url": "https://viamotionhsi.netplus.ch/live/eds/tv5mondefbs/browser-HLS8/tv5mondefbs.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "TV Mainfranken (1080p) [Not 24/7]",
+        "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tvmainfranken.png",
+        "url": "https://tvtouringw.iptv-playoutcenter.de/tvtouringw/tvtouringw.stream_1/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "TV Oberfranken (TVO) (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/tjD9fX2.png",
+        "url": "https://tvoberfranken.iptv-playoutcenter.de/tvoberfranken/tvoberfranken.stream_1/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Un Village Français (720p)",
+        "logo": "",
+        "url": "https://jmp2.uk/plu-6304f2e2eb10450007298023.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Unifranz (720p)",
+        "logo": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
+        "url": "https://live.enhdtv.com:8081/8192/index.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "WaterBear (1080p)",
+        "logo": "https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png",
+        "url": "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Zee Bollymovies (1080p) [Geo-blocked]",
+        "logo": "https://framerusercontent.com/images/mqfJ18x4jYe0GbZUbxSHsbnWU.png?scale-down-to=512",
+        "url": "https://amg17931-zee-amg17931c8-samsung-th-6526.playouts.now.amagi.tv/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Zee Bollymovies Australia (1080p) [Geo-blocked]",
+        "logo": "https://framerusercontent.com/images/mqfJ18x4jYe0GbZUbxSHsbnWU.png?scale-down-to=512",
+        "url": "https://amg17931-zee-amg17931c8-samsung-au-8871.playouts.now.amagi.tv/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    },
+    {
+        "name": "Zee One Français (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",
+        "url": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
+        "cat": "Général",
+        "score": 0
+    }
+]

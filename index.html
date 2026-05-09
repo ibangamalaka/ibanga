@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBANGA TV | Elite Streaming</title>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* DESIGN SYSTÈME */
+        :root {
+            --primary: #e50914; /* Rouge Netflix */
+            --bg: #050505;
+            --surface: #121212;
+            --text: #ffffff;
+            --text-dim: #b3b3b3;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* LECTEUR VIDÉO FIXE (MOBILE FIRST) */
+        .player-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #000;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+        }
+
+        .video-container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            aspect-ratio: 16/9;
+            background: #000;
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            outline: none;
+        }
+
+        /* NAVIGATION & RECHERCHE */
+        .top-bar {
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .logo-area {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-area h1 {
+            font-size: 22px;
+            margin: 0;
+            color: var(--primary);
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        .live-dot {
+            font-size: 11px;
+            background: rgba(229, 9, 20, 0.2);
+            color: var(--primary);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .search-wrapper {
+            background: var(--surface);
+            border-radius: 12px;
+            padding: 12px 15px;
+            display: flex;
+            align-items: center;
+            border: 1px solid #222;
+        }
+
+        .search-wrapper input {
+            background: transparent;
+            border: none;
+            color: white;
+            margin-left: 10px;
+            width: 100%;
+            outline: none;
+            font-size: 16px;
+        }
+
+        /* GRILLE DE CHAÎNES */
+        .content {
+            padding: 0 15px 100px 15px;
+        }
+
+        .category-title {
+            font-size: 14px;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 20px 0 15px 0;
+        }
+
+        .channel-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+            gap: 12px;
+        }
+
+        .channel-card {
+            background: var(--surface);
+            border-radius: 12px;
+            padding: 12px;
+            text-align: center;
+            transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid transparent;
+            cursor: pointer;
+        }
+
+        .channel-card:active {
+            transform: scale(0.92);
+            background: #1a1a1a;
+        }
+
+        .channel-card img {
+            width: 100%;
+            height: 60px;
+            object-fit: contain;
+            margin-bottom: 8px;
+            border-radius: 6px;
+            background: #fff; /* Fond blanc pour les logos transparents */
+        }
+
+        .channel-card p {
+            margin: 0;
+            font-size: 11px;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* BARRE DE NAVIGATION BASSE */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(15px);
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 0;
+            border-top: 1px solid #222;
+            z-index: 2000;
+        }
+
+        .nav-item {
+            color: var(--text-dim);
+            text-align: center;
+            font-size: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .nav-item i {
+            font-size: 20px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .nav-item.active {
+            color: var(--primary);
+        }
+
+        /* CHARGEMENT */
+        #loading-screen {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-dim);
+        }
+
+        /* PC / TABLETTE OPTIMISATION */
+        @media (min-width: 768px) {
+            .channel-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            .video-container {
+                max-height: 70vh;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="player-header">
+    <div class="video-container">
+        <video id="video" controls autoplay muted></video>
+    </div>
+</div>
+
+<div class="top-bar">
+    <div class="logo-area">
+        <h1>IBANGA TV</h1>
+        <div class="live-dot"><i class="fas fa-broadcast-tower"></i> EN DIRECT</div>
+    </div>
+    <div class="search-wrapper">
+        <i class="fas fa-search" style="color: #444;"></i>
+        <input type="text" id="search" placeholder="Rechercher parmi 1000 chaînes...">
+    </div>
+</div>
+
+<div class="content">
+    <div class="category-title" id="cat-label">Bouquet Premium Francophone</div>
+    <div id="loading-screen">
+        <i class="fas fa-circle-notch fa-spin fa-2x"></i>
+        <p>Génération du bouquet...</p>
+    </div>
+    <div class="channel-grid" id="grid"></div>
+</div>
+
+<div class="bottom-nav">
+    <div class="nav-item active" onclick="filterCat('all')"><i class="fas fa-home"></i>Accueil</div>
+    <div class="nav-item" onclick="filterCat('Sport')"><i class="fas fa-trophy"></i>Sport</div>
+    <div class="nav-item" onclick="filterCat('Cinéma')"><i class="fas fa-film"></i>Cinéma</div>
+    <div class="nav-item" onclick="filterCat('Afrique')"><i class="fas fa-globe-africa"></i>Afrique</div>
+</div>
+
+<script>
+    const video = document.getElementById('video');
+    const grid = document.getElementById('grid');
+    const search = document.getElementById('search');
+    const loading = document.getElementById('loading-screen');
+    let allChannels = [];
+
+    // FONCTION DE LECTURE
+    function play(url) {
+        if (Hls.isSupported()) {
+            const hls = new Hls();
+            hls.loadSource(url);
+            hls.attachMedia(video);
+            hls.on(Hls.Events.MANIFEST_PARSED, () => {
+                video.muted = false;
+                video.play();
+            });
+        } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+            video.src = url;
+            video.play();
+        }
+        // Remonte au lecteur automatiquement sur mobile
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // FONCTION D'AFFICHAGE DES CARTES
+    function render(data) {
+        grid.innerHTML = data.map(ch => `
+            <div class="channel-card" onclick="play('${ch.url}')">
+                <img src="${ch.logo}" onerror="this.src='https://via.placeholder.com/150x80?text=${ch.name}'">
+                <p>${ch.name}</p>
+            </div>
+        `).join('');
+    }
+
+    // FILTRAGE PAR CATÉGORIE
+    function filterCat(cat) {
+        document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
+        event.currentTarget.classList.add('active');
+        
+        const filtered = (cat === 'all') ? allChannels : allChannels.filter(c => c.cat === cat);
+        render(filtered);
+    }
+
+    // CHARGEMENT DU FICHIER JSON (Généré par ton Python)
+    fetch('channels.json')
+        .then(response => response.json())
+        .then(data => {
+            allChannels = data;
+            loading.style.display = 'none';
+            render(allChannels);
+            
+            // Lecture auto de la première chaîne
+            if(allChannels.length > 0) play(allChannels[0].url);
+        })
+        .catch(err => {
+            loading.innerHTML = "<p>Erreur : Fichier channels.json introuvable.</p>";
+        });
+
+    // RECHERCHE INSTANTANÉE
+    search.oninput = (e) => {
+        const val = e.target.value.toLowerCase();
+        const filtered = allChannels.filter(c => c.name.toLowerCase().includes(val));
+        render(filtered);
+    };
+</script>
+
+</body>
+</html>
